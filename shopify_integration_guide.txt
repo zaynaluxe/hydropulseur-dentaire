@@ -1,0 +1,39 @@
+
+GUIDE D'INTÉGRATION SHOPIFY (ZIMZO)
+-------------------------------------------------------
+
+Voici les éléments à copier-coller dans votre interface Shopify pour obtenir le même rendu :
+
+1. STRUCTURE DU PRODUIT (Liquid / JSON)
+---------------------------------------
+Si vous utilisez un thème moderne (OS 2.0 comme Dawn), créez un nouveau "Template" de produit appelé `hydropulseur-zimzo`.
+
+2. COPYWRITING PRÊT À COLLER :
+------------------------------
+
+TITRE PRODUIT :
+Hydropulseur Dentaire Portable 4-en-1 | Nettoyage de Qualité Professionnelle | ZIMZO
+
+DESCRIPTION COURTE :
+"Le secret d'un sourire éclatant et de gencives saines avec Zimzo. Élimine 99.9% de la plaque dentaire là où la brosse à dents s'arrête."
+
+SECTION BÉNÉFICES (HTML/Rich Text) :
+<ul>
+  <li><strong>Sourire Éclatant :</strong> Élimine les taches de café et de tabac.</li>
+  <li><strong>Haleine Fraîche :</strong> Déloge les bactéries inaccessibles.</li>
+  <li><strong>Gencives Saines :</strong> Réduit les saignements dès 7 jours avec Zimzo.</li>
+  <li><strong>Spécial Bagues :</strong> Nettoyage orthodontique facile.</li>
+</ul>
+
+3. CONFIGURATION DES VARIANTES :
+--------------------------------
+Couleurs recommandées : Blanc Premium, Bleu Glacier, Vert Menthe.
+
+4. STYLE & TYPOGRAPHIE :
+------------------------
+Utilisez une police Serif classique de type 'Bookman Old Style' pour vos titres dans les paramètres de thème Shopify.
+
+5. ACCENTS SEO SHOPIFY :
+------------------------
+Balise Title : Hydropulseur Dentaire Portable - Nettoyage Professionnel | Zimzo
+Meta Description : Achetez l'hydropulseur dentaire portable 4-en-1 au meilleur prix au Maroc chez Zimzo. Élimine la plaque dentaire, idéal pour bagues et gencives sensibles. Livraison gratuite !
